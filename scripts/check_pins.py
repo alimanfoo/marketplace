@@ -43,14 +43,14 @@ def main():
         name, source = plugin["name"], plugin["source"]
         commits = release_commits(source["url"])
         if commits is None:
-            print(f"{name}: cannot list the tags of {source['url']}", flush=True)
+            print(f"{name}: cannot list the tags of {source['url']}")
             passed = False
             continue
         tags = [tag for tag, sha in commits.items() if sha == source["sha"]]
         if tags:
-            print(f"{name}: {source['sha']} is {', '.join(tags)}", flush=True)
+            print(f"{name}: {source['sha']} is {', '.join(tags)}")
         else:
-            print(f"{name}: {source['sha']} is not the commit of a v* tag", flush=True)
+            print(f"{name}: {source['sha']} is not the commit of a v* tag")
             passed = False
     return 0 if passed else 1
 

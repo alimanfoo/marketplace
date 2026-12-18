@@ -51,7 +51,7 @@ def check(*, name, root, plugin, version):
         print(f"{name}: no prompts")
         return True
     for prompt in prompts:
-        print(f"{name}: checking {prompt}", flush=True)
+        print(f"{name}: checking {prompt}")
     checker = ["uvx", f"scena-lang=={version}", "check", *prompts]
     return subprocess.run(checker, check=False, cwd=root).returncode == 0
 
@@ -77,21 +77,19 @@ def main(*, folders):
         manifest = json.loads((scena / ".claude-plugin/plugin.json").read_text())
         version = manifest["version"]
         print(f"Checking with scena-lang {version}")
-        results = [len(fetched) == len(needed)]
+        passed = len(fetched) == len(needed)
         if folders:
             for folder in folders:
                 path = Path(folder)
-                results.append(
-                    check(name=folder, root=path, plugin=path, version=version)
-                )
+                if not check(name=folder, root=path, plugin=path, version=version):
+                    passed = False
         else:
             for name in fetched:
                 root = clones / name
                 plugin = root / sources[name].get("path", "")
-                results.append(
-                    check(name=name, root=root, plugin=plugin, version=version)
-                )
-    return 0 if all(results) else 1
+                if not check(name=name, root=root, plugin=plugin, version=version):
+                    passed = False
+    return 0 if passed else 1
 
 
 if __name__ == "__main__":
