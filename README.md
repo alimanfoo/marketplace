@@ -5,13 +5,11 @@ The plugin marketplace for [dream](https://github.com/alimanfoo/dream),
 [be](https://github.com/alimanfoo/be), for Claude Code and Codex. Each plugin
 lives in its own repository, and this marketplace pins each one at a release.
 
-| Plugin | What it is                                                                       |
-| ------ | -------------------------------------------------------------------------------- |
-| dream  | Tools for developing and maintaining great code with minimal user input.         |
-| scena  | A scripting language for agents that makes control flow explicit and checkable. |
-| be     | Persona skills for your coding agents.                                           |
-
 ## Install
+
+If you installed dream, scena or be from its own marketplace, first follow
+[Moving from the old marketplaces](#moving-from-the-old-marketplaces), so that
+you never have two copies of a plugin.
 
 Claude Code:
 
@@ -48,9 +46,9 @@ and likewise for scena and be, then restart.
 ## Moving from the old marketplaces
 
 Each plugin used to have its own marketplace, named `dream`, `scena` or `be`,
-with install IDs such as `dream@dream`. This marketplace replaces them. If you
-added one, remove it before you install from this one, so that you never have
-two copies of a plugin. Run the lines for the marketplaces you added.
+with install IDs such as `dream@dream`. This marketplace replaces them. Before
+you install from it, remove each old marketplace you added, with its lines
+below.
 
 Claude Code, where removing a marketplace uninstalls its plugins:
 
