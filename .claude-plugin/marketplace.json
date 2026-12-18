@@ -1,0 +1,38 @@
+{
+  "name": "alimanfoo",
+  "owner": {
+    "name": "Alistair Miles"
+  },
+  "description": "Plugins by Alistair Miles: dream, scena and be.",
+  "plugins": [
+    {
+      "name": "dream",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alimanfoo/dream.git",
+        "path": "plugins/dream",
+        "sha": "68dee1415c8eb6bb714d0df7c4316f1c3fe1acb6"
+      },
+      "description": "Tools for developing and maintaining great code with minimal user input."
+    },
+    {
+      "name": "scena",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alimanfoo/scena.git",
+        "sha": "e509a7be114172df665795335a6db90ac405fd25"
+      },
+      "description": "Scena, a scripting language for agents that makes control flow explicit and checkable."
+    },
+    {
+      "name": "be",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alimanfoo/be.git",
+        "path": "plugins/be",
+        "sha": "1a0a4a9d93cac0aff5b3ff4425c636e13e3da56a"
+      },
+      "description": "Persona skills for your coding agents."
+    }
+  ]
+}
