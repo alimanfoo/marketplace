@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/alimanfoo/dream.git",
         "path": "plugins/dream",
-        "sha": "fa58bd6aa8e7127d72804b58369de730d664aa01"
+        "sha": "319bcce72da0108390912eac3e6ea9cda4a0a98d"
       },
       "description": "Tools for developing and maintaining great code with minimal user input."
     },
@@ -20,7 +20,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/alimanfoo/scena.git",
-        "sha": "856af2e68448303c934378dc2a1b5a39e9217377"
+        "sha": "e1822fe2e44d6ca337f096ecc06c3119d0f03a24"
       },
       "description": "Scena, a scripting language for agents that makes control flow explicit and checkable."
     },
