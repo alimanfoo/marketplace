@@ -20,7 +20,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/alimanfoo/scena.git",
-        "sha": "e1822fe2e44d6ca337f096ecc06c3119d0f03a24"
+        "sha": "72f6c0cf209172f70a49a04741677f42e775ba98"
       },
       "description": "Scena, a scripting language for agents that makes control flow explicit and checkable."
     },
